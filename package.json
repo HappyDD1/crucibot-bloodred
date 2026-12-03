@@ -1,0 +1,15 @@
+{
+  "name": "crucibot-bloodred",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=22.12.0 <25" },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "test": "node scripts/test.mjs",
+    "train": "node work/training/train-bloodred.cjs --self-play --initial outputs/policy-alternative.json",
+    "local": "node scripts/local.mjs",
+    "test:network": "node scripts/local.mjs --test",
+    "host:tco": "node work/training/remote-host.cjs --official",
+    "host:server": "node work/training/remote-host.cjs"
+  }
+}
