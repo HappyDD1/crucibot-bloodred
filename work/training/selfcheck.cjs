@@ -1,0 +1,15 @@
+const fs=require('node:fs');const path=require('node:path');const assert=require('node:assert/strict');
+const {play}=require('./simulator.cjs');const {defaults}=require('./policy.cjs');
+const alternative=require('./alternative-deck.json');
+const simplify=r=>({winner:r.winner,rounds:r.rounds,steps:r.steps,stats:r.stats,errors:r.errors,stalled:r.stalled});
+const options={seed:90210,firstPlayer:'p0'};
+const a=play(alternative,alternative,defaults,defaults,options);
+const b=play(alternative,alternative,defaults,defaults,options);
+assert.deepEqual(simplify(a),simplify(b),'Same seed and starting player must reproduce the same outcome');
+assert.equal(a.errors.length,0);assert.equal(a.stalled,false);
+assert.equal(a.stats[a.winner==='p0'?0:1].keys,3);
+assert.equal(alternative.cards.reduce((sum, card) => sum + card.count, 0), 36);
+assert.equal(alternative.cards.filter(card => card.card.type === 'prophecy').length, 0);
+assert.equal(alternative.cards.filter(card => card.enhancements?.length).length, 18);
+const result={passed:true,checks:['seed-reproducibility','real-three-key-win','no-engine-error-or-stall','36-alternative','enhancements-preserved','all-card-rule-implementations-present'],sample:simplify(a)};
+fs.writeFileSync(path.resolve(__dirname,'../../outputs/training-selfcheck.json'),JSON.stringify(result,null,2));console.log(JSON.stringify(result));

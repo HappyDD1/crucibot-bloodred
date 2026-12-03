@@ -1,0 +1,6 @@
+const {parentPort}=require('node:worker_threads'),{play}=require('./simulator.cjs'),old=require('./policy-before-bloodred-20261110.cjs'),current=require('./bloodred-policy.cjs');
+const online=require('./bloodred-online-opponents.json');
+const {promptCommand}=require('./prompt-policy.cjs');const baselineChoose=(s,n,w,m,r)=>promptCommand(s,n)||old.choose(s,n,w,m,r);
+const decks={mirror:require('./alternative-deck.json')};
+online.train.forEach((d,i)=>decks['train'+i]=d);online.heldout.forEach((d,i)=>decks['heldout'+i]=d);
+parentPort.on('message',task=>{try{let steps=0;const wrap=choose=>(s,n,w,m,r)=>{const command=choose(s,n,w,m,r);if(++steps%100===0)parentPort.postMessage({id:task.id,progress:{steps,name:n,menu:s.players[n].menuTitle,source:s.players[n].controls?.find(c=>c.source)?.source?.id,command}});return command;};const result=play(decks.mirror,decks[task.opponent],task.weights,task.opponentWeights||old.defaults,{seed:task.seed,firstPlayer:task.firstPlayer,chooseA:wrap(task.variant==='old'?baselineChoose:current.choose),chooseB:wrap(task.opponentVariant==='new'?current.choose:baselineChoose),maxSteps:2400,maxRounds:85,trace:!!task.trace});parentPort.postMessage({id:task.id,result});}catch(e){parentPort.postMessage({id:task.id,error:e.stack});}});

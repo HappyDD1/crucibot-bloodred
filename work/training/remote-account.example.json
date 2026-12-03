@@ -1,0 +1,6 @@
+{
+  "base": "https://keyteki.example.org",
+  "username": "YOUR_BOT_USERNAME",
+  "password": "YOUR_BOT_PASSWORD",
+  "deckId": 0
+}

@@ -1,0 +1,2291 @@
+{
+  "expansion": 800,
+  "uuid": "64b32fc8-92a6-4156-a596-873605f6fd5b",
+  "identity": "血红邦国封臣e·威尔森",
+  "name": "血红邦国封臣E·威尔森",
+  "houses": [
+    "geistoid",
+    "logos",
+    "skyborn"
+  ],
+  "cards": [
+    {
+      "id": "de-doss",
+      "count": 1,
+      "house": "logos",
+      "isNonDeck": false,
+      "enhancements": [
+        "geistoid"
+      ],
+      "uuid": "581451f8-4226-460e-85d9-ca7db1e27ef7",
+      "card": {
+        "id": "de-doss",
+        "name": "De-Doss",
+        "type": "upgrade",
+        "house": "logos",
+        "rarity": "Uncommon",
+        "number": "192",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/800_192_aa01e70eaaa8_en.png",
+        "amber": 1,
+        "traits": [],
+        "locale": {
+          "de": {
+            "name": "De-Doss"
+          },
+          "en": {
+            "name": "De-Doss"
+          },
+          "es": {
+            "name": "De-Doss"
+          },
+          "fr": {
+            "name": "Déni de Service"
+          },
+          "it": {
+            "name": "De-Doss"
+          },
+          "pl": {
+            "name": "De-Doss"
+          },
+          "pt": {
+            "name": "De-Doss"
+          },
+          "th": {
+            "name": "De-Doss"
+          },
+          "vi": {
+            "name": "Từ-Chối-Phục-Vụ"
+          },
+          "zhhans": {
+            "name": "分布式阻断"
+          },
+          "zhhant": {
+            "name": "反攻擊器"
+          }
+        },
+        "armor": null,
+        "armorTotal": null,
+        "power": null,
+        "text": "This creature gains, “Your opponent cannot play creatures more powerful than this creature.”\n",
+        "keywords": [],
+        "expansion": 800,
+        "packCode": "AS"
+      }
+    },
+    {
+      "id": "seeker-missiles",
+      "count": 1,
+      "house": "skyborn",
+      "isNonDeck": false,
+      "card": {
+        "id": "seeker-missiles",
+        "name": "Seeker Missiles",
+        "type": "action",
+        "house": "skyborn",
+        "rarity": "Common",
+        "number": "298",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/800_298_a5d5c231d0c1_en.png",
+        "amber": 1,
+        "traits": [],
+        "locale": {
+          "de": {
+            "name": "Zielsuchende Raketen"
+          },
+          "en": {
+            "name": "Seeker Missiles"
+          },
+          "es": {
+            "name": "Seeker Missiles"
+          },
+          "fr": {
+            "name": "Missiles Chercheurs"
+          },
+          "it": {
+            "name": "Seeker Missiles"
+          },
+          "pl": {
+            "name": "Seeker Missiles"
+          },
+          "pt": {
+            "name": "Seeker Missiles"
+          },
+          "th": {
+            "name": "Seeker Missiles"
+          },
+          "vi": {
+            "name": "Tên Lửa Dò Tìm"
+          },
+          "zhhans": {
+            "name": "追踪导弹"
+          },
+          "zhhant": {
+            "name": "追擊導彈"
+          }
+        },
+        "armor": null,
+        "armorTotal": null,
+        "power": null,
+        "text": "Play: Deal 2 to a creature for each Skyborn flank creature.\n",
+        "keywords": [],
+        "expansion": 800,
+        "packCode": "AS"
+      }
+    },
+    {
+      "id": "help-from-future-self",
+      "count": 1,
+      "house": "logos",
+      "isNonDeck": false,
+      "enhancements": [
+        "discard"
+      ],
+      "uuid": "251a009f-f827-4f45-8797-a2740c6113d2",
+      "card": {
+        "id": "help-from-future-self",
+        "name": "Help from Future Self",
+        "type": "action",
+        "house": "logos",
+        "rarity": "Special",
+        "number": "125",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/939_125_ff3a98cf9e38_en.png",
+        "amber": 1,
+        "traits": [],
+        "locale": {
+          "de": {
+            "name": "Hilfe vom zukünftigen Ich"
+          },
+          "en": {
+            "name": "Help from Future Self"
+          },
+          "es": {
+            "name": "Help from Future Self"
+          },
+          "fr": {
+            "name": "Help from Future Self"
+          },
+          "it": {
+            "name": "Help from Future Self"
+          },
+          "pl": {
+            "name": "Help from Future Self"
+          },
+          "pt": {
+            "name": "Help from Future Self"
+          },
+          "th": {
+            "name": "Help from Future Self"
+          },
+          "zhhans": {
+            "name": "Help from Future Self"
+          },
+          "zhhant": {
+            "name": "Help from Future Self"
+          },
+          "vi": {
+            "name": "Help from Future Self"
+          }
+        },
+        "armor": null,
+        "armorTotal": null,
+        "power": null,
+        "text": "Play: Search your deck and discard pile for a Timetraveller, reveal it, and put it into your hand. Shuffle your discard pile into your deck.",
+        "keywords": [],
+        "expansion": 939,
+        "packCode": "VM2025"
+      }
+    },
+    {
+      "id": "pke-syphonator",
+      "count": 1,
+      "house": "geistoid",
+      "isNonDeck": false,
+      "enhancements": [
+        "capture",
+        "discard"
+      ],
+      "uuid": "9a125487-ade5-497b-a717-05d8b8e65407",
+      "card": {
+        "id": "pke-syphonator",
+        "name": "P.K.E. Syphonator",
+        "type": "creature",
+        "house": "geistoid",
+        "rarity": "Rare",
+        "number": "051",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/928_051_d219d7433a3f_en.png",
+        "amber": 0,
+        "traits": [
+          "specter"
+        ],
+        "locale": {
+          "de": {
+            "name": "P.K.E.-Absauger"
+          },
+          "en": {
+            "name": "P.K.E. Syphonator"
+          },
+          "es": {
+            "name": "P.K.E. Syphonator"
+          },
+          "fr": {
+            "name": "Sniffeur P.K.E"
+          },
+          "it": {
+            "name": "P.K.E. Syphonator"
+          },
+          "pl": {
+            "name": "P.K.E. Syphonator"
+          },
+          "pt": {
+            "name": "P.K.E. Syphonator"
+          },
+          "th": {
+            "name": "P.K.E. Syphonator"
+          },
+          "vi": {
+            "name": "P.K.E. Syphonator"
+          },
+          "zhhans": {
+            "name": "P.K.E. Syphonator"
+          },
+          "zhhant": {
+            "name": "P.K.E. Syphonator"
+          }
+        },
+        "armor": 0,
+        "armorTotal": 0,
+        "power": 2,
+        "text": "Play: Gain 1 for each card in your opponent’s archives. Your opponent discards each card in their archives.\n",
+        "keywords": [],
+        "expansion": 928,
+        "packCode": "DM"
+      }
+    },
+    {
+      "id": "remote-access",
+      "count": 1,
+      "house": "logos",
+      "isNonDeck": false,
+      "card": {
+        "id": "remote-access",
+        "name": "Remote Access",
+        "type": "action",
+        "house": "logos",
+        "rarity": "Uncommon",
+        "number": "196",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/800_196_8235ead68087_en.png",
+        "amber": 1,
+        "traits": [],
+        "locale": {
+          "de": {
+            "name": "Fernsteuerung"
+          },
+          "en": {
+            "name": "Remote Access"
+          },
+          "es": {
+            "name": "Remote Access"
+          },
+          "fr": {
+            "name": "Activation à Distance"
+          },
+          "it": {
+            "name": "Remote Access"
+          },
+          "pl": {
+            "name": "Remote Access"
+          },
+          "pt": {
+            "name": "Remote Access"
+          },
+          "th": {
+            "name": "Remote Access"
+          },
+          "zhhans": {
+            "name": "远程连接"
+          },
+          "zhhant": {
+            "name": "遠端存取"
+          },
+          "vi": {
+            "name": "Truy Cập Từ Xa"
+          }
+        },
+        "armor": null,
+        "armorTotal": null,
+        "power": null,
+        "text": "Play: Use an enemy artifact as if it were yours.",
+        "keywords": [],
+        "expansion": 800,
+        "packCode": "AS"
+      }
+    },
+    {
+      "id": "skippy-the-glorious",
+      "count": 1,
+      "house": "logos",
+      "isNonDeck": false,
+      "enhancements": [
+        "capture"
+      ],
+      "uuid": "e70ab3c2-d519-46eb-920b-a5e2a23978fc",
+      "card": {
+        "id": "skippy-the-glorious",
+        "name": "Skippy the Glorious",
+        "type": "creature",
+        "house": "logos",
+        "rarity": "Common",
+        "number": "210",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/800_210_35644871a08f_en.png",
+        "amber": 0,
+        "traits": [
+          "ai"
+        ],
+        "locale": {
+          "de": {
+            "name": "Skippy der Glorreiche"
+          },
+          "en": {
+            "name": "Skippy the Glorious"
+          },
+          "es": {
+            "name": "Skippy the Glorious"
+          },
+          "fr": {
+            "name": "Skippy le Glorieux"
+          },
+          "it": {
+            "name": "Skippy the Glorious"
+          },
+          "pl": {
+            "name": "Skippy the Glorious"
+          },
+          "pt": {
+            "name": "Skippy the Glorious"
+          },
+          "th": {
+            "name": "Skippy the Glorious"
+          },
+          "vi": {
+            "name": "Skippy Vinh Quang"
+          },
+          "zhhans": {
+            "name": "辉煌的斯基皮"
+          },
+          "zhhant": {
+            "name": "光榮的史奇皮"
+          }
+        },
+        "armor": 0,
+        "armorTotal": 0,
+        "power": 3,
+        "text": "Play/After Reap: Archive the top card of your deck. \nScrap: Use an opponent’s artifact as if it were yours. If you do, draw a card.\n",
+        "keywords": [],
+        "expansion": 800,
+        "packCode": "AS"
+      }
+    },
+    {
+      "id": "thoughtcatcher",
+      "count": 1,
+      "house": "geistoid",
+      "isNonDeck": false,
+      "enhancements": [
+        "discard"
+      ],
+      "uuid": "a90e34bd-57ea-45d1-a955-3a2f5b31f4df",
+      "card": {
+        "id": "thoughtcatcher",
+        "name": "Thoughtcatcher",
+        "type": "creature",
+        "house": "geistoid",
+        "rarity": "Uncommon",
+        "number": "068",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/928_068_54bef3fbbccd_en.png",
+        "amber": 0,
+        "traits": [
+          "specter",
+          "robot"
+        ],
+        "locale": {
+          "de": {
+            "name": "Gedankenfänger"
+          },
+          "en": {
+            "name": "Thoughtcatcher"
+          },
+          "es": {
+            "name": "Thoughtcatcher"
+          },
+          "fr": {
+            "name": "Attrape-Pensées"
+          },
+          "it": {
+            "name": "Thoughtcatcher"
+          },
+          "pl": {
+            "name": "Thoughtcatcher"
+          },
+          "pt": {
+            "name": "Thoughtcatcher"
+          },
+          "th": {
+            "name": "Thoughtcatcher"
+          },
+          "vi": {
+            "name": "Thoughtcatcher"
+          },
+          "zhhans": {
+            "name": "Thoughtcatcher"
+          },
+          "zhhant": {
+            "name": "Thoughtcatcher"
+          }
+        },
+        "armor": 0,
+        "armorTotal": 0,
+        "power": 5,
+        "text": "Enhance .\nEach friendly creature with  on it gains, “Destroyed: Draw 1 card.”\n",
+        "keywords": [],
+        "expansion": 928,
+        "packCode": "DM"
+      }
+    },
+    {
+      "id": "wurm-tunnel",
+      "count": 1,
+      "house": "logos",
+      "isNonDeck": false,
+      "card": {
+        "id": "wurm-tunnel",
+        "name": "Wurm Tunnel",
+        "type": "action",
+        "house": "logos",
+        "rarity": "Common",
+        "number": "211",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/800_211_a803a1ce0613_en.png",
+        "amber": 0,
+        "traits": [],
+        "locale": {
+          "de": {
+            "name": "Wurmtunnel"
+          },
+          "en": {
+            "name": "Wurm Tunnel"
+          },
+          "es": {
+            "name": "Wurm Tunnel"
+          },
+          "fr": {
+            "name": "Tunnel de Ver"
+          },
+          "it": {
+            "name": "Wurm Tunnel"
+          },
+          "pl": {
+            "name": "Wurm Tunnel"
+          },
+          "pt": {
+            "name": "Wurm Tunnel"
+          },
+          "th": {
+            "name": "Wurm Tunnel"
+          },
+          "vi": {
+            "name": "Đường Hầm Sâu"
+          },
+          "zhhans": {
+            "name": "地虫隧道"
+          },
+          "zhhant": {
+            "name": "蠕蟲隧道"
+          }
+        },
+        "armor": null,
+        "armorTotal": null,
+        "power": null,
+        "text": "Enhance .\nPlay: Move 1 from a creature to the common supply. If you do, draw 2 cards.\n",
+        "keywords": [],
+        "expansion": 800,
+        "packCode": "AS"
+      }
+    },
+    {
+      "id": "cændle-unit",
+      "count": 1,
+      "house": "logos",
+      "isNonDeck": false,
+      "enhancements": [
+        "skyborn"
+      ],
+      "uuid": "265a8c16-ed52-4f09-83ad-d597107e1845",
+      "card": {
+        "id": "cændle-unit",
+        "name": "C.Æ.N.D.L.E. Unit",
+        "type": "creature",
+        "house": "logos",
+        "rarity": "Uncommon",
+        "number": "066",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/886_066_6c19a0c63b42_en.png",
+        "amber": 0,
+        "traits": [
+          "robot"
+        ],
+        "locale": {
+          "de": {
+            "name": "K.Æ.R.Z.E.N.-Einheit"
+          },
+          "en": {
+            "name": "C.Æ.N.D.L.E. Unit"
+          },
+          "es": {
+            "name": "Unidad C.Æ.N.D.E.L.A."
+          },
+          "fr": {
+            "name": "Unité C.H.Ao.N.D.E.L.L.E."
+          },
+          "it": {
+            "name": "C.Æ.N.D.L.E. Unit"
+          },
+          "pl": {
+            "name": "C.Æ.N.D.L.E. Unit"
+          },
+          "pt": {
+            "name": "C.Æ.N.D.L.E. Unit"
+          },
+          "th": {
+            "name": "C.Æ.N.D.L.E. Unit"
+          },
+          "zhhans": {
+            "name": "烛型单元"
+          },
+          "zhhant": {
+            "name": "燭型單位"
+          },
+          "vi": {
+            "name": "Đơn vị Đ.È.N.C.Æ.Y."
+          }
+        },
+        "armor": 1,
+        "armorTotal": 1,
+        "power": 5,
+        "text": "After an enemy creature reaps, draw a card.\nAction: Capture 1.\n",
+        "keywords": [],
+        "expansion": 886,
+        "packCode": "PV"
+      }
+    },
+    {
+      "id": "veil-of-ectoplasm",
+      "count": 1,
+      "house": "geistoid",
+      "isNonDeck": false,
+      "card": {
+        "id": "veil-of-ectoplasm",
+        "name": "Veil of Ectoplasm",
+        "type": "action",
+        "house": "geistoid",
+        "rarity": "Uncommon",
+        "number": "066",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/939_066_ea25a3013397_en.png",
+        "amber": 0,
+        "traits": [],
+        "locale": {
+          "de": {
+            "name": "Ektoplasma-Schleier"
+          },
+          "en": {
+            "name": "Veil of Ectoplasm"
+          },
+          "es": {
+            "name": "Veil of Ectoplasm"
+          },
+          "fr": {
+            "name": "Veil of Ectoplasm"
+          },
+          "it": {
+            "name": "Veil of Ectoplasm"
+          },
+          "pl": {
+            "name": "Veil of Ectoplasm"
+          },
+          "pt": {
+            "name": "Veil of Ectoplasm"
+          },
+          "th": {
+            "name": "Veil of Ectoplasm"
+          },
+          "vi": {
+            "name": "Veil of Ectoplasm"
+          },
+          "zhhans": {
+            "name": "Veil of Ectoplasm"
+          },
+          "zhhant": {
+            "name": "Veil of Ectoplasm"
+          }
+        },
+        "armor": null,
+        "armorTotal": null,
+        "power": null,
+        "text": "Play: For each Geistoid card in your discard pile, a friendly creature captures 1.\n",
+        "keywords": [],
+        "expansion": 939,
+        "packCode": "VM2025"
+      }
+    },
+    {
+      "id": "quantum-mouse",
+      "count": 1,
+      "house": "logos",
+      "isNonDeck": false,
+      "card": {
+        "id": "quantum-mouse",
+        "name": "Quantum Mouse",
+        "type": "creature",
+        "house": "logos",
+        "rarity": "Common",
+        "number": "209",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/800_209_c7a4e5ff5cc5_en.png",
+        "amber": 0,
+        "traits": [
+          "cyborg"
+        ],
+        "locale": {
+          "de": {
+            "name": "Quanten-Maus"
+          },
+          "en": {
+            "name": "Quantum Mouse"
+          },
+          "es": {
+            "name": "Quantum Mouse"
+          },
+          "fr": {
+            "name": "Souris Quantique"
+          },
+          "it": {
+            "name": "Quantum Mouse"
+          },
+          "pl": {
+            "name": "Quantum Mouse"
+          },
+          "pt": {
+            "name": "Quantum Mouse"
+          },
+          "th": {
+            "name": "Quantum Mouse"
+          },
+          "vi": {
+            "name": "Chuột Lượng Tử"
+          },
+          "zhhans": {
+            "name": "量子标鼠"
+          },
+          "zhhant": {
+            "name": "量子老鼠"
+          }
+        },
+        "armor": 0,
+        "armorTotal": 0,
+        "power": 1,
+        "text": "Enhance .\nWhen you would resolve a  bonus icon, you may choose to resolve it as a  bonus icon instead.\n",
+        "keywords": [],
+        "expansion": 800,
+        "packCode": "AS"
+      }
+    },
+    {
+      "id": "timetraveller",
+      "count": 1,
+      "house": "logos",
+      "isNonDeck": false,
+      "enhancements": [
+        "skyborn"
+      ],
+      "uuid": "b0878840-ee64-45c3-9b2c-fbf526fd31de",
+      "card": {
+        "id": "timetraveller",
+        "name": "Timetraveller",
+        "type": "creature",
+        "house": "logos",
+        "rarity": "Rare",
+        "number": "096",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/939_096_58d9e4918c5c_en.png",
+        "amber": 1,
+        "traits": [
+          "human",
+          "scientist"
+        ],
+        "locale": {
+          "de": {
+            "name": "Zeitreisender"
+          },
+          "en": {
+            "name": "Timetraveller"
+          },
+          "es": {
+            "name": "Timetraveller"
+          },
+          "fr": {
+            "name": "Timetraveller"
+          },
+          "it": {
+            "name": "Timetraveller"
+          },
+          "pl": {
+            "name": "Timetraveller"
+          },
+          "pt": {
+            "name": "Timetraveller"
+          },
+          "th": {
+            "name": "Timetraveller"
+          },
+          "zhhans": {
+            "name": "Timetraveller"
+          },
+          "zhhant": {
+            "name": "Timetraveller"
+          },
+          "vi": {
+            "name": "Timetraveller"
+          }
+        },
+        "armor": 0,
+        "armorTotal": 0,
+        "power": 2,
+        "text": "Play: Draw 2 cards.\nAction: Shuffle Timetraveller into your deck.\n",
+        "keywords": [],
+        "expansion": 939,
+        "packCode": "VM2025"
+      }
+    },
+    {
+      "id": "sloppy-labwork",
+      "count": 1,
+      "house": "logos",
+      "isNonDeck": false,
+      "card": {
+        "id": "sloppy-labwork",
+        "name": "Sloppy Labwork",
+        "type": "action",
+        "house": "logos",
+        "rarity": "Uncommon",
+        "number": "108",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/874_108_9db45e0320de_en.png",
+        "amber": 1,
+        "traits": [],
+        "locale": {
+          "de": {
+            "name": "Sloppy Labwork"
+          },
+          "en": {
+            "name": "Sloppy Labwork"
+          },
+          "es": {
+            "name": "Sloppy Labwork"
+          },
+          "fr": {
+            "name": "Sloppy Labwork"
+          },
+          "it": {
+            "name": "Sloppy Labwork"
+          },
+          "pl": {
+            "name": "Sloppy Labwork"
+          },
+          "pt": {
+            "name": "Sloppy Labwork"
+          },
+          "th": {
+            "name": "Sloppy Labwork"
+          },
+          "zhhans": {
+            "name": "Sloppy Labwork"
+          },
+          "zhhant": {
+            "name": "Sloppy Labwork"
+          },
+          "ko": {
+            "name": "엉성한 실험"
+          },
+          "vi": {
+            "name": "Nghiên Cứu Vụng Về"
+          },
+          "ru": {
+            "name": "Sloppy Labwork"
+          }
+        },
+        "armor": null,
+        "armorTotal": null,
+        "power": null,
+        "text": "Play: Archive a card. Discard a card from your hand.\n",
+        "keywords": [],
+        "expansion": 874,
+        "packCode": "MoMu"
+      }
+    },
+    {
+      "id": "junk-restoration",
+      "count": 1,
+      "house": "geistoid",
+      "isNonDeck": false,
+      "enhancements": [
+        "logos",
+        "capture"
+      ],
+      "uuid": "1a96d507-9c37-4b5e-b359-c03f0bc62634",
+      "card": {
+        "id": "junk-restoration",
+        "name": "Junk Restoration",
+        "type": "action",
+        "house": "geistoid",
+        "rarity": "Common",
+        "number": "159",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/800_159_61cb22db0774_en.png",
+        "amber": 1,
+        "traits": [],
+        "locale": {
+          "de": {
+            "name": "Schrott-Restaurierung"
+          },
+          "en": {
+            "name": "Junk Restoration"
+          },
+          "es": {
+            "name": "Junk Restoration"
+          },
+          "fr": {
+            "name": "Recyclage des Débris"
+          },
+          "it": {
+            "name": "Junk Restoration"
+          },
+          "pl": {
+            "name": "Junk Restoration"
+          },
+          "pt": {
+            "name": "Junk Restoration"
+          },
+          "th": {
+            "name": "Junk Restoration"
+          },
+          "vi": {
+            "name": "Phục Hồi Phế Liệu"
+          },
+          "zhhans": {
+            "name": "垃圾复原"
+          },
+          "zhhant": {
+            "name": "修復廢品"
+          }
+        },
+        "armor": null,
+        "armorTotal": null,
+        "power": null,
+        "text": "Enhance .\nPlay: Discard the top 3 cards of your deck. You may put a card discarded this way into your hand.\n",
+        "keywords": [],
+        "expansion": 800,
+        "packCode": "AS"
+      }
+    },
+    {
+      "id": "ley-earl-of-hurl",
+      "count": 1,
+      "house": "skyborn",
+      "isNonDeck": false,
+      "enhancements": [
+        "amber",
+        "draw"
+      ],
+      "uuid": "f9f6ab10-e577-495f-818a-9ecee496a80b",
+      "card": {
+        "id": "ley-earl-of-hurl",
+        "name": "Ley, Earl of Hurl",
+        "type": "creature",
+        "house": "skyborn",
+        "rarity": "Rare",
+        "number": "217",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/918_217_b0bdf790e0de_en.png",
+        "amber": 0,
+        "traits": [
+          "human",
+          "pilot"
+        ],
+        "locale": {
+          "de": {
+            "name": "Ley, Earl of Hurl"
+          },
+          "en": {
+            "name": "Ley, Earl of Hurl"
+          },
+          "es": {
+            "name": "Ley, Earl of Hurl"
+          },
+          "fr": {
+            "name": "Ley, Comte de Hurle"
+          },
+          "it": {
+            "name": "Ley, Earl of Hurl"
+          },
+          "pl": {
+            "name": "Ley, Earl of Hurl"
+          },
+          "pt": {
+            "name": "Ley, Earl of Hurl"
+          },
+          "th": {
+            "name": "Ley, Earl of Hurl"
+          },
+          "vi": {
+            "name": "Ley, Earl of Hurl"
+          },
+          "zhhans": {
+            "name": "疾冲伯爵勒"
+          },
+          "zhhant": {
+            "name": "赫爾伯爵雷"
+          }
+        },
+        "armor": 2,
+        "armorTotal": 2,
+        "power": 4,
+        "text": "Destroyed: If Ley, Earl of Hurl is not on a flank, fully heal it, exhaust it, ward it, and move it to a flank instead.\n",
+        "keywords": [],
+        "expansion": 918,
+        "packCode": "CC"
+      }
+    },
+    {
+      "id": "against-all-flags",
+      "count": 1,
+      "house": "skyborn",
+      "isNonDeck": false,
+      "card": {
+        "id": "against-all-flags",
+        "name": "Against All Flags",
+        "type": "action",
+        "house": "skyborn",
+        "rarity": "Common",
+        "number": "227",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/928_227_59834adc27d1_en.png",
+        "amber": 1,
+        "traits": [],
+        "locale": {
+          "de": {
+            "name": "Gegen alle Flaggen"
+          },
+          "en": {
+            "name": "Against All Flags"
+          },
+          "es": {
+            "name": "Against All Flags"
+          },
+          "fr": {
+            "name": "À l’Abordage !"
+          },
+          "it": {
+            "name": "Against All Flags"
+          },
+          "pl": {
+            "name": "Against All Flags"
+          },
+          "pt": {
+            "name": "Against All Flags"
+          },
+          "th": {
+            "name": "Against All Flags"
+          },
+          "vi": {
+            "name": "Against All Flags"
+          },
+          "zhhans": {
+            "name": "Against All Flags"
+          },
+          "zhhant": {
+            "name": "Against All Flags"
+          }
+        },
+        "armor": null,
+        "armorTotal": null,
+        "power": null,
+        "text": "Play: Steal 2 if any flank creature shares a house with another flank creature. Otherwise, steal 1.\n",
+        "keywords": [],
+        "expansion": 928,
+        "packCode": "DM"
+      }
+    },
+    {
+      "id": "eureka",
+      "count": 1,
+      "house": "logos",
+      "isNonDeck": false,
+      "card": {
+        "id": "eureka",
+        "name": "Eureka!",
+        "type": "action",
+        "house": "logos",
+        "rarity": "Uncommon",
+        "number": "103",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/939_103_595ecf394b87_en.png",
+        "amber": 1,
+        "traits": [],
+        "locale": {
+          "de": {
+            "name": "Heureka!"
+          },
+          "en": {
+            "name": "Eureka!"
+          },
+          "es": {
+            "name": "Eureka!"
+          },
+          "fr": {
+            "name": "Eureka!"
+          },
+          "it": {
+            "name": "Eureka!"
+          },
+          "pl": {
+            "name": "Eureka!"
+          },
+          "pt": {
+            "name": "Eureka!"
+          },
+          "th": {
+            "name": "Eureka!"
+          },
+          "zhhans": {
+            "name": "Eureka!"
+          },
+          "zhhant": {
+            "name": "Eureka!"
+          },
+          "ko": {
+            "name": "유레카!"
+          },
+          "vi": {
+            "name": "Eureka!"
+          }
+        },
+        "armor": null,
+        "armorTotal": null,
+        "power": null,
+        "text": "Alpha.\nPlay: Gain 2. Archive 2 random cards.\n",
+        "keywords": [
+          "alpha"
+        ],
+        "expansion": 939,
+        "packCode": "VM2025"
+      }
+    },
+    {
+      "id": "razor-s-gambit",
+      "count": 1,
+      "house": "skyborn",
+      "isNonDeck": false,
+      "enhancements": [
+        "capture",
+        "damage",
+        "draw"
+      ],
+      "uuid": "2d97c923-1274-400c-a2fe-8974a6853c5d",
+      "card": {
+        "id": "razor-s-gambit",
+        "name": "Razor’s Gambit",
+        "type": "artifact",
+        "house": "skyborn",
+        "rarity": "Rare",
+        "number": "208",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/928_208_0885e96e079c_en.png",
+        "amber": 0,
+        "traits": [
+          "item"
+        ],
+        "locale": {
+          "de": {
+            "name": "Rasierer-Gambit"
+          },
+          "en": {
+            "name": "Razor’s Gambit"
+          },
+          "es": {
+            "name": "Razor’s Gambit"
+          },
+          "fr": {
+            "name": "Stratagème du Rasoir"
+          },
+          "it": {
+            "name": "Razor’s Gambit"
+          },
+          "pl": {
+            "name": "Razor’s Gambit"
+          },
+          "pt": {
+            "name": "Razor’s Gambit"
+          },
+          "th": {
+            "name": "Razor’s Gambit"
+          },
+          "vi": {
+            "name": "Razor’s Gambit"
+          },
+          "zhhans": {
+            "name": "Razor’s Gambit"
+          },
+          "zhhant": {
+            "name": "Razor’s Gambit"
+          }
+        },
+        "armor": null,
+        "armorTotal": null,
+        "power": null,
+        "text": "Enhance  . (These icons have already been added to cards in your deck.)\nAction: Ready and fight with a friendly Skyborn creature. If your blue key is forged, repeat the preceding effect.\n",
+        "keywords": [],
+        "expansion": 928,
+        "packCode": "DM"
+      }
+    },
+    {
+      "id": "bux-bastian",
+      "count": 1,
+      "house": "skyborn",
+      "isNonDeck": false,
+      "card": {
+        "id": "bux-bastian",
+        "name": "Bux Bastian",
+        "type": "creature",
+        "house": "skyborn",
+        "rarity": "Common",
+        "number": "241",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/918_241_f435b29b2d90_en.png",
+        "amber": 0,
+        "traits": [
+          "halyard",
+          "human"
+        ],
+        "locale": {
+          "de": {
+            "name": "Bux Bastian"
+          },
+          "en": {
+            "name": "Bux Bastian"
+          },
+          "es": {
+            "name": "Bux Bastian"
+          },
+          "fr": {
+            "name": "Bux Bastian"
+          },
+          "it": {
+            "name": "Bux Bastian"
+          },
+          "pl": {
+            "name": "Bux Bastian"
+          },
+          "pt": {
+            "name": "Bux Bastian"
+          },
+          "th": {
+            "name": "Bux Bastian"
+          },
+          "vi": {
+            "name": "Bux Bastian"
+          },
+          "zhhans": {
+            "name": "巴克丝•巴斯蒂安"
+          },
+          "zhhant": {
+            "name": "巴克斯．巴斯蒂安"
+          }
+        },
+        "armor": 0,
+        "armorTotal": 0,
+        "power": 3,
+        "text": "Enhance .\nScrap: Exalt an enemy flank creature.\n",
+        "keywords": [],
+        "expansion": 918,
+        "packCode": "CC"
+      }
+    },
+    {
+      "id": "parabyte",
+      "count": 1,
+      "house": "geistoid",
+      "isNonDeck": false,
+      "card": {
+        "id": "parabyte",
+        "name": "Parabyte",
+        "type": "creature",
+        "house": "geistoid",
+        "rarity": "Common",
+        "number": "073",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/939_073_a88b75effe71_en.png",
+        "amber": 0,
+        "traits": [
+          "specter",
+          "ai"
+        ],
+        "locale": {
+          "de": {
+            "name": "Parabyte"
+          },
+          "en": {
+            "name": "Parabyte"
+          },
+          "es": {
+            "name": "Parabyte"
+          },
+          "fr": {
+            "name": "Parabyte"
+          },
+          "it": {
+            "name": "Parabyte"
+          },
+          "pl": {
+            "name": "Parabyte"
+          },
+          "pt": {
+            "name": "Parabyte"
+          },
+          "th": {
+            "name": "Parabyte"
+          },
+          "vi": {
+            "name": "Parabyte"
+          },
+          "zhhans": {
+            "name": "Parabyte"
+          },
+          "zhhant": {
+            "name": "Parabyte"
+          }
+        },
+        "armor": 0,
+        "armorTotal": 0,
+        "power": 2,
+        "text": "Your opponent’s keys cost +1 for each  on friendly creatures.\nPlay/After Reap: A friendly creature captures 1.\n",
+        "keywords": [],
+        "expansion": 939,
+        "packCode": "VM2025"
+      }
+    },
+    {
+      "id": "bomb-arang",
+      "count": 1,
+      "house": "skyborn",
+      "isNonDeck": false,
+      "enhancements": [
+        "capture"
+      ],
+      "uuid": "8f016aea-fe8a-4143-ac0b-14166d392992",
+      "card": {
+        "id": "bomb-arang",
+        "name": "Bomb-arang",
+        "type": "action",
+        "house": "skyborn",
+        "rarity": "Common",
+        "number": "239",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/918_239_a1c36227642c_en.png",
+        "amber": 1,
+        "traits": [],
+        "locale": {
+          "de": {
+            "name": "Bomb-arang"
+          },
+          "en": {
+            "name": "Bomb-arang"
+          },
+          "es": {
+            "name": "Bomb-arang"
+          },
+          "fr": {
+            "name": "Boom’erang"
+          },
+          "it": {
+            "name": "Bomb-arang"
+          },
+          "pl": {
+            "name": "Bomb-arang"
+          },
+          "pt": {
+            "name": "Bomb-arang"
+          },
+          "th": {
+            "name": "Bomb-arang"
+          },
+          "vi": {
+            "name": "Bomb-arang"
+          },
+          "zhhans": {
+            "name": "回旋炸弹"
+          },
+          "zhhant": {
+            "name": "迴力炮"
+          }
+        },
+        "armor": null,
+        "armorTotal": null,
+        "power": null,
+        "text": "Play: Deal 3 to an enemy creature.  If that creature is not destroyed, deal 1 to a friendly creature.\n",
+        "keywords": [],
+        "expansion": 918,
+        "packCode": "CC"
+      }
+    },
+    {
+      "id": "harvest-skimmer",
+      "count": 1,
+      "house": "geistoid",
+      "isNonDeck": false,
+      "card": {
+        "id": "harvest-skimmer",
+        "name": "Harvest Skimmer",
+        "type": "creature",
+        "house": "geistoid",
+        "rarity": "Common",
+        "number": "156",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/800_156_5fc363e7d6db_en.png",
+        "amber": 0,
+        "traits": [
+          "specter",
+          "robot"
+        ],
+        "locale": {
+          "de": {
+            "name": "Erntesammler"
+          },
+          "en": {
+            "name": "Harvest Skimmer"
+          },
+          "es": {
+            "name": "Harvest Skimmer"
+          },
+          "fr": {
+            "name": "Moissonneuse-Gratteuse"
+          },
+          "it": {
+            "name": "Harvest Skimmer"
+          },
+          "pl": {
+            "name": "Harvest Skimmer"
+          },
+          "pt": {
+            "name": "Harvest Skimmer"
+          },
+          "th": {
+            "name": "Harvest Skimmer"
+          },
+          "vi": {
+            "name": "Máy Rút Mùa Màng"
+          },
+          "zhhans": {
+            "name": "废货捡漏者"
+          },
+          "zhhant": {
+            "name": "收割捕手"
+          }
+        },
+        "armor": 0,
+        "armorTotal": 0,
+        "power": 5,
+        "text": "After Reap: Discard the top card of your deck. If it is a creature, gain 1.\n",
+        "keywords": [],
+        "expansion": 800,
+        "packCode": "AS"
+      }
+    },
+    {
+      "id": "ezra-paws",
+      "count": 1,
+      "house": "logos",
+      "isNonDeck": false,
+      "card": {
+        "id": "ezra-paws",
+        "name": "Ezra Paws",
+        "type": "creature",
+        "house": "logos",
+        "rarity": "Common",
+        "number": "205",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/800_205_278802d640d4_en.png",
+        "amber": 0,
+        "traits": [
+          "cyborg"
+        ],
+        "locale": {
+          "de": {
+            "name": "Ezra-Pfoten"
+          },
+          "en": {
+            "name": "Ezra Paws"
+          },
+          "es": {
+            "name": "Ezra Paws"
+          },
+          "fr": {
+            "name": "Ezra Patounes"
+          },
+          "it": {
+            "name": "Ezra Paws"
+          },
+          "pl": {
+            "name": "Ezra Paws"
+          },
+          "pt": {
+            "name": "Ezra Paws"
+          },
+          "th": {
+            "name": "Ezra Paws"
+          },
+          "vi": {
+            "name": "Móng Vuốt Ezra"
+          },
+          "zhhans": {
+            "name": "以斯拉•犬爪"
+          },
+          "zhhant": {
+            "name": "小爪艾茲拉"
+          }
+        },
+        "armor": 0,
+        "armorTotal": 0,
+        "power": 2,
+        "text": "Play/After Reap: Reveal your opponent’s hand. Draw a card.\n",
+        "keywords": [],
+        "expansion": 800,
+        "packCode": "AS"
+      }
+    },
+    {
+      "id": "harvest-skimmer",
+      "count": 1,
+      "house": "geistoid",
+      "isNonDeck": false,
+      "enhancements": [
+        "capture",
+        "discard"
+      ],
+      "uuid": "204dd6bf-7e34-4788-8470-b2a6a753958f",
+      "card": {
+        "id": "harvest-skimmer",
+        "name": "Harvest Skimmer",
+        "type": "creature",
+        "house": "geistoid",
+        "rarity": "Common",
+        "number": "156",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/800_156_5fc363e7d6db_en.png",
+        "amber": 0,
+        "traits": [
+          "specter",
+          "robot"
+        ],
+        "locale": {
+          "de": {
+            "name": "Erntesammler"
+          },
+          "en": {
+            "name": "Harvest Skimmer"
+          },
+          "es": {
+            "name": "Harvest Skimmer"
+          },
+          "fr": {
+            "name": "Moissonneuse-Gratteuse"
+          },
+          "it": {
+            "name": "Harvest Skimmer"
+          },
+          "pl": {
+            "name": "Harvest Skimmer"
+          },
+          "pt": {
+            "name": "Harvest Skimmer"
+          },
+          "th": {
+            "name": "Harvest Skimmer"
+          },
+          "vi": {
+            "name": "Máy Rút Mùa Màng"
+          },
+          "zhhans": {
+            "name": "废货捡漏者"
+          },
+          "zhhant": {
+            "name": "收割捕手"
+          }
+        },
+        "armor": 0,
+        "armorTotal": 0,
+        "power": 5,
+        "text": "After Reap: Discard the top card of your deck. If it is a creature, gain 1.\n",
+        "keywords": [],
+        "expansion": 800,
+        "packCode": "AS"
+      }
+    },
+    {
+      "id": "transmuting-lift",
+      "count": 1,
+      "house": "skyborn",
+      "isNonDeck": false,
+      "enhancements": [
+        "capture"
+      ],
+      "uuid": "c4c88b11-0934-46ec-8450-2531fd81f44a",
+      "card": {
+        "id": "transmuting-lift",
+        "name": "Transmuting Lift",
+        "type": "upgrade",
+        "house": "skyborn",
+        "rarity": "Uncommon",
+        "number": "237",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/918_237_145ff78e6ad3_en.png",
+        "amber": 1,
+        "traits": [],
+        "locale": {
+          "de": {
+            "name": "Transmuting Lift"
+          },
+          "en": {
+            "name": "Transmuting Lift"
+          },
+          "es": {
+            "name": "Transmuting Lift"
+          },
+          "fr": {
+            "name": "Élévateur"
+          },
+          "it": {
+            "name": "Transmuting Lift"
+          },
+          "pl": {
+            "name": "Transmuting Lift"
+          },
+          "pt": {
+            "name": "Transmuting Lift"
+          },
+          "th": {
+            "name": "Transmuting Lift"
+          },
+          "vi": {
+            "name": "Transmuting Lift"
+          },
+          "zhhans": {
+            "name": "变形飞翼"
+          },
+          "zhhant": {
+            "name": "轉化升空"
+          }
+        },
+        "armor": null,
+        "armorTotal": null,
+        "power": null,
+        "text": "This creature gains, “After Reap: You may move this creature anywhere in its controller’s battleline.”\n",
+        "keywords": [],
+        "expansion": 918,
+        "packCode": "CC"
+      }
+    },
+    {
+      "id": "wellstring",
+      "count": 1,
+      "house": "geistoid",
+      "isNonDeck": false,
+      "enhancements": [
+        "skyborn"
+      ],
+      "uuid": "6a8ac16b-5610-45dc-b151-1bb67c319de0",
+      "card": {
+        "id": "wellstring",
+        "name": "Wellstring",
+        "type": "creature",
+        "house": "geistoid",
+        "rarity": "Common",
+        "number": "165",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/800_165_fd52ee73adb3_en.png",
+        "amber": 0,
+        "traits": [
+          "robot",
+          "specter"
+        ],
+        "locale": {
+          "de": {
+            "name": "Feinsehne"
+          },
+          "en": {
+            "name": "Wellstring"
+          },
+          "es": {
+            "name": "Wellstring"
+          },
+          "fr": {
+            "name": "Cordulliste"
+          },
+          "it": {
+            "name": "Wellstring"
+          },
+          "pl": {
+            "name": "Wellstring"
+          },
+          "pt": {
+            "name": "Wellstring"
+          },
+          "th": {
+            "name": "Wellstring"
+          },
+          "vi": {
+            "name": "Xạ Thủ"
+          },
+          "zhhans": {
+            "name": "劲弦"
+          },
+          "zhhant": {
+            "name": "長弦"
+          }
+        },
+        "armor": 0,
+        "armorTotal": 0,
+        "power": 3,
+        "text": "Enhance .\nAfter Fight/After Reap: Deal 3 to a creature.\n",
+        "keywords": [],
+        "expansion": 800,
+        "packCode": "AS"
+      }
+    },
+    {
+      "id": "razor-s-gambit",
+      "count": 1,
+      "house": "skyborn",
+      "isNonDeck": false,
+      "card": {
+        "id": "razor-s-gambit",
+        "name": "Razor’s Gambit",
+        "type": "artifact",
+        "house": "skyborn",
+        "rarity": "Rare",
+        "number": "208",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/928_208_0885e96e079c_en.png",
+        "amber": 0,
+        "traits": [
+          "item"
+        ],
+        "locale": {
+          "de": {
+            "name": "Rasierer-Gambit"
+          },
+          "en": {
+            "name": "Razor’s Gambit"
+          },
+          "es": {
+            "name": "Razor’s Gambit"
+          },
+          "fr": {
+            "name": "Stratagème du Rasoir"
+          },
+          "it": {
+            "name": "Razor’s Gambit"
+          },
+          "pl": {
+            "name": "Razor’s Gambit"
+          },
+          "pt": {
+            "name": "Razor’s Gambit"
+          },
+          "th": {
+            "name": "Razor’s Gambit"
+          },
+          "vi": {
+            "name": "Razor’s Gambit"
+          },
+          "zhhans": {
+            "name": "Razor’s Gambit"
+          },
+          "zhhant": {
+            "name": "Razor’s Gambit"
+          }
+        },
+        "armor": null,
+        "armorTotal": null,
+        "power": null,
+        "text": "Enhance  . (These icons have already been added to cards in your deck.)\nAction: Ready and fight with a friendly Skyborn creature. If your blue key is forged, repeat the preceding effect.\n",
+        "keywords": [],
+        "expansion": 928,
+        "packCode": "DM"
+      }
+    },
+    {
+      "id": "bux-bastian",
+      "count": 1,
+      "house": "skyborn",
+      "isNonDeck": false,
+      "enhancements": [
+        "geistoid",
+        "capture"
+      ],
+      "uuid": "4e897f16-9f34-4ff5-80a7-bd45166e5426",
+      "card": {
+        "id": "bux-bastian",
+        "name": "Bux Bastian",
+        "type": "creature",
+        "house": "skyborn",
+        "rarity": "Common",
+        "number": "241",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/918_241_f435b29b2d90_en.png",
+        "amber": 0,
+        "traits": [
+          "halyard",
+          "human"
+        ],
+        "locale": {
+          "de": {
+            "name": "Bux Bastian"
+          },
+          "en": {
+            "name": "Bux Bastian"
+          },
+          "es": {
+            "name": "Bux Bastian"
+          },
+          "fr": {
+            "name": "Bux Bastian"
+          },
+          "it": {
+            "name": "Bux Bastian"
+          },
+          "pl": {
+            "name": "Bux Bastian"
+          },
+          "pt": {
+            "name": "Bux Bastian"
+          },
+          "th": {
+            "name": "Bux Bastian"
+          },
+          "vi": {
+            "name": "Bux Bastian"
+          },
+          "zhhans": {
+            "name": "巴克丝•巴斯蒂安"
+          },
+          "zhhant": {
+            "name": "巴克斯．巴斯蒂安"
+          }
+        },
+        "armor": 0,
+        "armorTotal": 0,
+        "power": 3,
+        "text": "Enhance .\nScrap: Exalt an enemy flank creature.\n",
+        "keywords": [],
+        "expansion": 918,
+        "packCode": "CC"
+      }
+    },
+    {
+      "id": "thoughtcatcher",
+      "count": 1,
+      "house": "geistoid",
+      "isNonDeck": false,
+      "card": {
+        "id": "thoughtcatcher",
+        "name": "Thoughtcatcher",
+        "type": "creature",
+        "house": "geistoid",
+        "rarity": "Uncommon",
+        "number": "068",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/928_068_54bef3fbbccd_en.png",
+        "amber": 0,
+        "traits": [
+          "specter",
+          "robot"
+        ],
+        "locale": {
+          "de": {
+            "name": "Gedankenfänger"
+          },
+          "en": {
+            "name": "Thoughtcatcher"
+          },
+          "es": {
+            "name": "Thoughtcatcher"
+          },
+          "fr": {
+            "name": "Attrape-Pensées"
+          },
+          "it": {
+            "name": "Thoughtcatcher"
+          },
+          "pl": {
+            "name": "Thoughtcatcher"
+          },
+          "pt": {
+            "name": "Thoughtcatcher"
+          },
+          "th": {
+            "name": "Thoughtcatcher"
+          },
+          "vi": {
+            "name": "Thoughtcatcher"
+          },
+          "zhhans": {
+            "name": "Thoughtcatcher"
+          },
+          "zhhant": {
+            "name": "Thoughtcatcher"
+          }
+        },
+        "armor": 0,
+        "armorTotal": 0,
+        "power": 5,
+        "text": "Enhance .\nEach friendly creature with  on it gains, “Destroyed: Draw 1 card.”\n",
+        "keywords": [],
+        "expansion": 928,
+        "packCode": "DM"
+      }
+    },
+    {
+      "id": "indigo-halyard",
+      "count": 1,
+      "house": "skyborn",
+      "isNonDeck": false,
+      "card": {
+        "id": "indigo-halyard",
+        "name": "Indigo Halyard",
+        "type": "creature",
+        "house": "skyborn",
+        "rarity": "Common",
+        "number": "243",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/918_243_4b1b3439c8e9_en.png",
+        "amber": 0,
+        "traits": [
+          "human",
+          "halyard"
+        ],
+        "locale": {
+          "de": {
+            "name": "Indigo Halyard"
+          },
+          "en": {
+            "name": "Indigo Halyard"
+          },
+          "es": {
+            "name": "Indigo Halyard"
+          },
+          "fr": {
+            "name": "Indigo Halyard"
+          },
+          "it": {
+            "name": "Indigo Halyard"
+          },
+          "pl": {
+            "name": "Indigo Halyard"
+          },
+          "pt": {
+            "name": "Indigo Halyard"
+          },
+          "th": {
+            "name": "Indigo Halyard"
+          },
+          "vi": {
+            "name": "Indigo Halyard"
+          },
+          "zhhans": {
+            "name": "靛蓝吊索"
+          },
+          "zhhant": {
+            "name": "靛藍．哈利亞德"
+          }
+        },
+        "armor": 0,
+        "armorTotal": 0,
+        "power": 5,
+        "text": "While your blue key is forged, Indigo Halyard gains, “After Reap: Ready and fight with another friendly creature.”\nWhile your opponent’s blue key is forged, each of Indigo Halyard’s neighbors gains taunt.\n",
+        "keywords": [],
+        "expansion": 918,
+        "packCode": "CC"
+      }
+    },
+    {
+      "id": "colonel-slime",
+      "count": 1,
+      "house": "geistoid",
+      "isNonDeck": false,
+      "card": {
+        "id": "colonel-slime",
+        "name": "Colonel Slime",
+        "type": "creature",
+        "house": "geistoid",
+        "rarity": "Common",
+        "number": "155",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/800_155_a6f81db62bdf_en.png",
+        "amber": 0,
+        "traits": [
+          "specter",
+          "recruiter"
+        ],
+        "locale": {
+          "de": {
+            "name": "Oberst Schlamm"
+          },
+          "en": {
+            "name": "Colonel Slime"
+          },
+          "es": {
+            "name": "Colonel Slime"
+          },
+          "fr": {
+            "name": "Colonel Slime"
+          },
+          "it": {
+            "name": "Colonel Slime"
+          },
+          "pl": {
+            "name": "Colonel Slime"
+          },
+          "pt": {
+            "name": "Colonel Slime"
+          },
+          "th": {
+            "name": "Colonel Slime"
+          },
+          "vi": {
+            "name": "Đại Tá Chất Nhờn"
+          },
+          "zhhans": {
+            "name": "黏液上校"
+          },
+          "zhhant": {
+            "name": "軟泥上校"
+          }
+        },
+        "armor": 0,
+        "armorTotal": 0,
+        "power": 5,
+        "text": "Enhance . (These icons have already been added to cards in your deck.)\nScrap: A friendly creature captures 1.\n",
+        "keywords": [],
+        "expansion": 800,
+        "packCode": "AS"
+      }
+    },
+    {
+      "id": "colonel-slime",
+      "count": 1,
+      "house": "geistoid",
+      "isNonDeck": false,
+      "enhancements": [
+        "damage"
+      ],
+      "uuid": "8a114384-789e-4fcd-8232-1e5525929268",
+      "card": {
+        "id": "colonel-slime",
+        "name": "Colonel Slime",
+        "type": "creature",
+        "house": "geistoid",
+        "rarity": "Common",
+        "number": "155",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/800_155_a6f81db62bdf_en.png",
+        "amber": 0,
+        "traits": [
+          "specter",
+          "recruiter"
+        ],
+        "locale": {
+          "de": {
+            "name": "Oberst Schlamm"
+          },
+          "en": {
+            "name": "Colonel Slime"
+          },
+          "es": {
+            "name": "Colonel Slime"
+          },
+          "fr": {
+            "name": "Colonel Slime"
+          },
+          "it": {
+            "name": "Colonel Slime"
+          },
+          "pl": {
+            "name": "Colonel Slime"
+          },
+          "pt": {
+            "name": "Colonel Slime"
+          },
+          "th": {
+            "name": "Colonel Slime"
+          },
+          "vi": {
+            "name": "Đại Tá Chất Nhờn"
+          },
+          "zhhans": {
+            "name": "黏液上校"
+          },
+          "zhhant": {
+            "name": "軟泥上校"
+          }
+        },
+        "armor": 0,
+        "armorTotal": 0,
+        "power": 5,
+        "text": "Enhance . (These icons have already been added to cards in your deck.)\nScrap: A friendly creature captures 1.\n",
+        "keywords": [],
+        "expansion": 800,
+        "packCode": "AS"
+      }
+    },
+    {
+      "id": "rose-of-sharon",
+      "count": 1,
+      "house": "skyborn",
+      "isNonDeck": false,
+      "card": {
+        "id": "rose-of-sharon",
+        "name": "Rose of Sharon",
+        "type": "creature",
+        "house": "skyborn",
+        "rarity": "Uncommon",
+        "number": "233",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/918_233_b9592d944573_en.png",
+        "amber": 0,
+        "traits": [
+          "ship"
+        ],
+        "locale": {
+          "de": {
+            "name": "Rose of Sharon"
+          },
+          "en": {
+            "name": "Rose of Sharon"
+          },
+          "es": {
+            "name": "Rose of Sharon"
+          },
+          "fr": {
+            "name": "La Rose de Sharon"
+          },
+          "it": {
+            "name": "Rose of Sharon"
+          },
+          "pl": {
+            "name": "Rose of Sharon"
+          },
+          "pt": {
+            "name": "Rose of Sharon"
+          },
+          "th": {
+            "name": "Rose of Sharon"
+          },
+          "vi": {
+            "name": "Rose of Sharon"
+          },
+          "zhhans": {
+            "name": "木槿号"
+          },
+          "zhhant": {
+            "name": "沙漠玫瑰號"
+          }
+        },
+        "armor": 1,
+        "armorTotal": 1,
+        "power": 3,
+        "text": "Deploy. Elusive.\nAction: Choose one of Rose of Sharon’s neighbors. Deal damage to an enemy creature equal to that neighbor’s power. If your red key is forged, repeat the preceding effect.\n",
+        "keywords": [
+          "deploy",
+          "elusive"
+        ],
+        "expansion": 918,
+        "packCode": "CC"
+      }
+    },
+    {
+      "id": "brillix-ponder",
+      "count": 1,
+      "house": "logos",
+      "isNonDeck": false,
+      "card": {
+        "id": "brillix-ponder",
+        "name": "Brillix Ponder",
+        "type": "creature",
+        "house": "logos",
+        "rarity": "Common",
+        "number": "201",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/800_201_52850ba65f44_en.png",
+        "amber": 0,
+        "traits": [
+          "cyborg",
+          "recruiter"
+        ],
+        "locale": {
+          "de": {
+            "name": "Brillix-Nachdenker"
+          },
+          "en": {
+            "name": "Brillix Ponder"
+          },
+          "es": {
+            "name": "Brillix Ponder"
+          },
+          "fr": {
+            "name": "Brillix le Réfléchi"
+          },
+          "it": {
+            "name": "Brillix Ponder"
+          },
+          "pl": {
+            "name": "Brillix Ponder"
+          },
+          "pt": {
+            "name": "Brillix Ponder"
+          },
+          "th": {
+            "name": "Brillix Ponder"
+          },
+          "vi": {
+            "name": "Brillix Ponder"
+          },
+          "zhhans": {
+            "name": "比利克斯•庞德"
+          },
+          "zhhant": {
+            "name": "光輝深思者"
+          }
+        },
+        "armor": 0,
+        "armorTotal": 0,
+        "power": 3,
+        "text": "Enhance . (These icons have already been added to cards in your deck.)\nScrap: Draw a card.\n",
+        "keywords": [],
+        "expansion": 800,
+        "packCode": "AS"
+      }
+    },
+    {
+      "id": "junk-restoration",
+      "count": 1,
+      "house": "geistoid",
+      "isNonDeck": false,
+      "enhancements": [
+        "skyborn",
+        "discard"
+      ],
+      "uuid": "1a96d507-9c37-4b5e-b359-c03f0bc62634",
+      "card": {
+        "id": "junk-restoration",
+        "name": "Junk Restoration",
+        "type": "action",
+        "house": "geistoid",
+        "rarity": "Common",
+        "number": "159",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/800_159_61cb22db0774_en.png",
+        "amber": 1,
+        "traits": [],
+        "locale": {
+          "de": {
+            "name": "Schrott-Restaurierung"
+          },
+          "en": {
+            "name": "Junk Restoration"
+          },
+          "es": {
+            "name": "Junk Restoration"
+          },
+          "fr": {
+            "name": "Recyclage des Débris"
+          },
+          "it": {
+            "name": "Junk Restoration"
+          },
+          "pl": {
+            "name": "Junk Restoration"
+          },
+          "pt": {
+            "name": "Junk Restoration"
+          },
+          "th": {
+            "name": "Junk Restoration"
+          },
+          "vi": {
+            "name": "Phục Hồi Phế Liệu"
+          },
+          "zhhans": {
+            "name": "垃圾复原"
+          },
+          "zhhant": {
+            "name": "修復廢品"
+          }
+        },
+        "armor": null,
+        "armorTotal": null,
+        "power": null,
+        "text": "Enhance .\nPlay: Discard the top 3 cards of your deck. You may put a card discarded this way into your hand.\n",
+        "keywords": [],
+        "expansion": 800,
+        "packCode": "AS"
+      }
+    },
+    {
+      "id": "bomb-arang",
+      "count": 1,
+      "house": "skyborn",
+      "isNonDeck": false,
+      "enhancements": [
+        "amber"
+      ],
+      "uuid": "8f016aea-fe8a-4143-ac0b-14166d392992",
+      "card": {
+        "id": "bomb-arang",
+        "name": "Bomb-arang",
+        "type": "action",
+        "house": "skyborn",
+        "rarity": "Common",
+        "number": "239",
+        "image": "https://mastervault-storage-prod.s3.amazonaws.com/media/card_front/en/918_239_a1c36227642c_en.png",
+        "amber": 1,
+        "traits": [],
+        "locale": {
+          "de": {
+            "name": "Bomb-arang"
+          },
+          "en": {
+            "name": "Bomb-arang"
+          },
+          "es": {
+            "name": "Bomb-arang"
+          },
+          "fr": {
+            "name": "Boom’erang"
+          },
+          "it": {
+            "name": "Bomb-arang"
+          },
+          "pl": {
+            "name": "Bomb-arang"
+          },
+          "pt": {
+            "name": "Bomb-arang"
+          },
+          "th": {
+            "name": "Bomb-arang"
+          },
+          "vi": {
+            "name": "Bomb-arang"
+          },
+          "zhhans": {
+            "name": "回旋炸弹"
+          },
+          "zhhant": {
+            "name": "迴力炮"
+          }
+        },
+        "armor": null,
+        "armorTotal": null,
+        "power": null,
+        "text": "Play: Deal 3 to an enemy creature.  If that creature is not destroyed, deal 1 to a friendly creature.\n",
+        "keywords": [],
+        "expansion": 918,
+        "packCode": "CC"
+      }
+    }
+  ],
+  "isAlliance": false,
+  "accolades": []
+}
