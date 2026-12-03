@@ -1,0 +1,121 @@
+{
+  "schema": 3,
+  "type": "evolution-optimized-linear-priority-policy",
+  "deckKey": "alternative",
+  "deckId": "64b32fc8-92a6-4156-a596-873605f6fd5b",
+  "deckName": "血红邦国封臣E·威尔森",
+  "policyVersion": "bloodred-v4",
+  "weights": {
+    "hand": 3.1697728399403666,
+    "ready": 2.5,
+    "amber": 2.2743822517482046,
+    "creature": 1.3347143006978064,
+    "power": 0.12,
+    "draw": 0.9939768064066671,
+    "control": 2.325718204712417,
+    "archive": 0.7,
+    "discardRisk": -1.4,
+    "reap": 2.307012229169327,
+    "fight": 0.8,
+    "action": 2.1646312291353973,
+    "prophecy": 0.8,
+    "capture": 0.5,
+    "targetThreat": 1.5395249632555539,
+    "houseArchive": 1.0346169137443997,
+    "card": {
+      "seeker-missiles": -0.23199385846965012,
+      "remote-access": 3.104971161810681,
+      "thoughtcatcher": 3.4968918101156063,
+      "razor-s-gambit": 2.099158472847193,
+      "bux-bastian": -2.1466063382104035,
+      "bomb-arang": 1.7420941751427765,
+      "harvest-skimmer": -1.6754910018625515,
+      "ezra-paws": 2.858469682771922,
+      "transmuting-lift": -0.07845517422538249,
+      "de-doss": 0.13185560906065566,
+      "veil-of-ectoplasm": -1.43136526780924,
+      "colonel-slime": -1.2913238486245033,
+      "rose-of-sharon": 0.9795692487199219,
+      "junk-restoration": 3.139647700628566
+    },
+    "bloodred": {
+      "denial": 1.3905946154115532,
+      "removal": 1.8410859558218042,
+      "engine": 1,
+      "cycling": 1.0656010993142429,
+      "archive": 0.8036139447550164
+    }
+  },
+  "sourceFiles": [
+    "policy.cjs",
+    "tempo.cjs",
+    "tactics.cjs",
+    "simulator.cjs",
+    "card-tactics.cjs",
+    "bloodred-policy.cjs",
+    "prompt-policy.cjs"
+  ],
+  "sourceHash": "5e4930afb2f87bd8477143adad108d3461186cf60df3bf0357f0075f8ea990d4",
+  "runId": "bloodred-2026-11-10T15-54-51-093Z",
+  "created": "2026-11-10T16:17:51.941Z",
+  "validatedImprovement": false,
+  "selectedWeights": "retained-and-revalidated",
+  "selectionRunId": "bloodred-2026-11-10T15-54-51-093Z",
+  "comparison": {
+    "baseline": {
+      "games": 210,
+      "wins": 168,
+      "losses": 42,
+      "failures": 0,
+      "cardsPerTurn": 3.3007751937984495,
+      "perOpponent": {
+        "heldout0": 28,
+        "heldout1": 28,
+        "heldout2": 21,
+        "heldout3": 28,
+        "heldout4": 24,
+        "heldout5": 28,
+        "mirror": 11
+      }
+    },
+    "candidate": {
+      "games": 210,
+      "wins": 180,
+      "losses": 30,
+      "failures": 0,
+      "cardsPerTurn": 3.68062015503876,
+      "perOpponent": {
+        "heldout0": 26,
+        "heldout1": 28,
+        "heldout2": 27,
+        "heldout3": 30,
+        "heldout4": 22,
+        "heldout5": 26,
+        "mirror": 21
+      }
+    },
+    "gains": 26,
+    "losses": 14,
+    "improvement": 0.05714285714285714,
+    "pairedOneSidedP": 0.0403452338759962,
+    "seedClusterOneSidedP": 0.044218443043064326
+  },
+  "primaryValidatedImprovement": true,
+  "independentConfirmation": {
+    "runId": "bloodred-confirm-2026-11-10T16-18-31-353Z",
+    "gamesPerPolicy": 420,
+    "baselineWins": 340,
+    "candidateWins": 360,
+    "improvement": 0.047619047619047616,
+    "seedClusterOneSidedP": 0.015244259987320447,
+    "failures": 0,
+    "targetMet": false,
+    "positiveStatisticalResult": true,
+    "leap": false
+  },
+  "cleanup": {
+    "updated": "2026-11-12T09:05:13.309Z",
+    "weightsUnchanged": true,
+    "historicalComparisonUsesRetainedMatches": true
+  }
+}
